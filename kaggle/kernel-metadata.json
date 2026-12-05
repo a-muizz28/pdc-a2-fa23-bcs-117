@@ -1,0 +1,17 @@
+{
+  "id": "abdulmuizz28/pdc-a2-fa23-bcs-117-train",
+  "title": "pdc-a2-fa23-bcs-117-train",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "abdulmuizz28/fa23-bcs-117-batch",
+    "abdulmuizz28/fa23-bcs-117-checkpoint"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
