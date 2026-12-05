@@ -1,0 +1,14 @@
+# model weights (stay on Kaggle / Docker image only)
+*.pt
+*.pth
+# secrets
+kaggle.json
+.env
+*.token
+# Food-101 images never live in this repo
+images/
+*.jpg
+# local outputs
+__pycache__/
+.venv/
+out/
